@@ -1,0 +1,12 @@
+---------------------------------------------
+  Digital Signature Verification Report
+---------------------------------------------
+Signed File      : test.txt
+Signature File   : signatures/test.sig
+Public Key File  : keys/public.pem
+Timestamp File   : timestamp.txt
+Timestamp Sig    : signatures/timestamp.sig
+Signature Status : ✅ VALID
+Timestamp Status : ✅ VALID
+Verified On      : 2025-07-10 14:27:38
+---------------------------------------------
